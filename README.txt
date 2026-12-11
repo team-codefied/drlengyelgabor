@@ -11,7 +11,7 @@ Shared files (assets/):
   style.css   all styling (colours from the book cover, Caladea font self-hosted, no Google Fonts)
   site.js     LINKS object: googlePlay, facebook, instagram, formEndpoint. Paste the URLs there;
               every buy button and social icon on all pages updates. Also runs the phone menu.
-  trailer.mp4 + trailer-poster.jpg   video trailer (1280x720)
+  trailer.mp4 + trailer-poster.jpg   video trailer (vertical 9:16, 720x1280)
   borito.jpg, szerzo.jpg, homlokzat.jpg, hatter-konferencia.jpg   images
   *-nagy-felbontas.jpg   high-res press downloads
   og-kep.jpg  social share image

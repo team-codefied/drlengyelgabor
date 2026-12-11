@@ -83,7 +83,7 @@ section.alt{background:var(--night2);border-top:1px solid var(--line);border-bot
 .split.r{grid-template-columns:.85fr 1.15fr}
 
 /* trailer */
-.video{position:relative;max-width:960px;margin:0 auto;border:1px solid var(--gold-soft);padding:10px;background:#000}
+.video{position:relative;max-width:420px;margin:0 auto;border:1px solid var(--gold-soft);padding:10px;background:#000}
 .video video{width:100%;height:auto;display:block;background:#000}
 
 /* author teaser / page */

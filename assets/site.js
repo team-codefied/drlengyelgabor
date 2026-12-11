@@ -4,8 +4,8 @@
    ============================================================ */
 var LINKS = {
   googlePlay: "",   // Google Play Books page of Hotel Trianon
-  facebook:   "",   // Facebook page of the author
-  instagram:  "",   // Instagram profile of the author
+  facebook:   "https://www.facebook.com/gabor.lengyel.1800",   // Facebook page of the author
+  instagram:  "https://www.instagram.com/lgabor70/",   // Instagram profile of the author
   formEndpoint: ""  // contact form endpoint, e.g. "https://formspree.io/f/XXXXXXX"
                     // (empty = the form opens the visitor's e-mail program instead)
 };
